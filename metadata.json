@@ -1,0 +1,6 @@
+{
+  "name": "Nexora - IT Business Management SaaS",
+  "description": "One Platform. Complete Business Control. Centralized IT agency management for clients, projects, tasks, invoices, payments, and expenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
