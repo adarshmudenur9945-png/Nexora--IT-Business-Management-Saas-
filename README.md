@@ -1,4 +1,5 @@
 # NEXORA — IT Business Management SaaS
+https://nexora-it-business-management-saas-gamma.vercel.app/
 
 > **Tagline:** One Platform. Complete Business Control.  
 > **Target Audience:** Small IT companies, website development agencies, custom software engineering studios.
